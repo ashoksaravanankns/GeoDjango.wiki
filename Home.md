@@ -1,4 +1,5 @@
 # GeoDjango
+
 **GeoDjango** intends to be a world-class geographic Web framework. Its goal is to make it as easy as possible to build GIS Web applications and harness the power of spatially enabled data.
 
 # Setup
@@ -57,7 +58,7 @@ Now create a new Django app by using
 `]`
 
 
-**Installing Spacial Database and extensions**
+# Installing Spacial Database and extensions
 
  Here Postgres is used since it supports spacial extensions
 
@@ -70,7 +71,7 @@ Following packages should be installed with Homebrew
 
 if other package other than Homebrew is used or windows user then follow [this link](https://docs.djangoproject.com/en/2.0/ref/contrib/gis/install/#macos) for platform-specific instructions.
 
-**Creating a spatial database**
+### Creating a spatial database
 
 PostGIS 2 includes an extension for PostgreSQL that’s used to enable spatial functionality:
 
@@ -197,6 +198,8 @@ create folder templates in project level and add index.html and use template vie
 
 include static assests in static folder (leaflet.js). now import leaflet.js and leaflet.css in index.html
 render leaflet map using ` {% leaflet_map "gis" %}`.
+
+**index.html**
 
 getLocation function captures user entered address and calls **getData** function which use google map geocoder api for geocoding given address and get location geometry based on address and calls **drawMap** function in success callback . drawmap function then make post request to the url endpoint which holds datasets and pass the coords and radius(hardcoded here but can be dynamic) dynamically to get_data function in **views.py** which in turn returns necessary datasets and marker is drawn to map on success callback.
 Note: post request should be sent along with X-CSRFToken . to create csrftoken create and use cookies by using
