@@ -5,7 +5,6 @@
 Django (2.0) and Python (3.6x) or above are required
 
 **Virtual Environments**
-This setup uses pyenv virtual environment 
+To install Pipenv we can use pip3 which Homebrew automatically installed for us alongside Python 3.
+`$ pip3 install pipenv`
 
-***
-Pipenv is similar to npm and yarn from the Node ecosystem: it creates a Pipfile containing software dependencies and a Pipfile.lock for ensuring deterministic builds. “Determinism” means that each and every time you download the software in a new virtual environment, you will have exactly the same configuration
